@@ -1,0 +1,19 @@
+{
+  "agent_name": "Paper Analysis Agent",
+  "agent_id": "69a014fa8b888baee3576bc5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "analyzed_papers": [
+      {
+        "title": "string",
+        "key_findings": ["string"],
+        "methodology": "string",
+        "relevance_score": "number",
+        "relevance_explanation": "string"
+      }
+    ],
+    "overall_summary": "string"
+  }
+}

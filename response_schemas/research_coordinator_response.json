@@ -1,0 +1,58 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "69a0151ec083fda5b47d1dea",
+  "description": "Coordinates the arXiv search and paper analysis workflow, routes user query to search agent, passes results to analysis agent, and aggregates final enriched paper list for display",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "papers": [
+      {
+        "title": "string",
+        "authors": [
+          "string"
+        ],
+        "abstract": "string",
+        "publication_date": "string",
+        "arxiv_url": "string",
+        "categories": [
+          "string"
+        ],
+        "key_findings": [
+          "string"
+        ],
+        "methodology": "string",
+        "relevance_score": "number",
+        "relevance_explanation": "string"
+      }
+    ],
+    "total_found": "number",
+    "query_used": "string",
+    "overall_summary": "string"
+  },
+  "example_response": {
+    "papers": [
+      {
+        "title": "sample string",
+        "authors": [
+          "sample string"
+        ],
+        "abstract": "sample string",
+        "publication_date": "sample string",
+        "arxiv_url": "sample string",
+        "categories": [
+          "sample string"
+        ],
+        "key_findings": [
+          "sample string"
+        ],
+        "methodology": "sample string",
+        "relevance_score": 0,
+        "relevance_explanation": "sample string"
+      }
+    ],
+    "total_found": 0,
+    "query_used": "sample string",
+    "overall_summary": "sample string"
+  }
+}

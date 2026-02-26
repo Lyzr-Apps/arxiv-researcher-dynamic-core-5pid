@@ -1,0 +1,26 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "69a0151ec083fda5b47d1dea",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "papers": [
+      {
+        "title": "string",
+        "authors": ["string"],
+        "abstract": "string",
+        "publication_date": "string",
+        "arxiv_url": "string",
+        "categories": ["string"],
+        "key_findings": ["string"],
+        "methodology": "string",
+        "relevance_score": "number",
+        "relevance_explanation": "string"
+      }
+    ],
+    "total_found": "number",
+    "query_used": "string",
+    "overall_summary": "string"
+  }
+}
